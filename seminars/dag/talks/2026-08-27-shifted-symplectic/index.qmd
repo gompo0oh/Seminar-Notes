@@ -1,0 +1,50 @@
+---
+title: "Shifted Symplectic Structures"
+speaker: "Hong Gil Dong"
+date: 2026-08-27
+seminar: "DAG"
+---
+
+<nav class="seminar-tabs" aria-label="Seminar navigation">
+  <a class="seminar-tab active" href="../../../dag/">DAG</a>
+  <a class="seminar-tab" href="../../../wall-crossing/">Wall Crossing</a>
+</nav>
+
+<header class="talk-header">
+  <p class="eyebrow">DAG · TALK</p>
+  <h1>Shifted Symplectic Structures</h1>
+  <p class="talk-meta">Hong Gil Dong <span>·</span> 27 August 2026</p>
+</header>
+
+::: {.panel-tabset .talk-panels}
+
+## Abstract
+
+We introduce shifted symplectic structures on derived Artin stacks and explain why the cotangent complex is the natural home for differential forms in derived geometry. The aim is to build intuition for the basic examples and their relation to moduli problems.
+
+## Lecture Notes
+
+### 1. The cotangent complex
+
+Let \(X\) be a derived Artin stack. Its cotangent complex is denoted by
+
+\[
+\mathbb{L}_X.
+\]
+
+The complex records infinitesimal deformation data. An \(n\)-shifted 2-form is, roughly, a map from \(\mathbb{T}_X\) to \(\mathbb{L}_X[n]\) satisfying a closedness condition.
+
+::: {.callout-note}
+## Reading
+
+Pantev–Toën–Vaquié–Vezzosi, *Shifted Symplectic Structures*.
+:::
+
+## Blackboard
+
+<div class="board-gallery">
+  <a href="images/board-01.svg"><img src="images/board-01.svg" alt="Example blackboard note: shifted forms"></a>
+  <a href="images/board-02.svg"><img src="images/board-02.svg" alt="Example blackboard note: cotangent complex"></a>
+</div>
+
+:::

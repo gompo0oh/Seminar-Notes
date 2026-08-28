@@ -1,0 +1,24 @@
+---
+title: "Seminar Notes"
+---
+
+<section class="home-intro">
+  <h1>SEMINAR NOTES</h1>
+</section>
+
+<div class="seminar-cards">
+  <a class="seminar-card dag-card" href="seminars/dag/">
+    <span class="card-index">01</span>
+    <h2>DAG</h2>
+    <p>Derived Algebraic Geometry</p>
+    <span class="card-description">Derived stacks, shifted geometry, moduli problems, and related topics.</span>
+    <span class="card-arrow">↗</span>
+  </a>
+  <a class="seminar-card wc-card" href="seminars/wall-crossing/">
+    <span class="card-index">02</span>
+    <h2>Wall Crossing</h2>
+    <p>DT theory and moduli spaces</p>
+    <span class="card-description">Wall-crossing formulas, CoHA, stability conditions, and enumerative geometry.</span>
+    <span class="card-arrow">↗</span>
+  </a>
+</div>

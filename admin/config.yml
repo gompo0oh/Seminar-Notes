@@ -1,0 +1,103 @@
+# This is a GitHub-backed Decap CMS skeleton.
+# GitHub Pages needs an OAuth authentication service before this editor can save.
+backend:
+  name: github
+  repo: gompo0oh/Seminar-Notes
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+publish_mode: simple
+editor:
+  preview: false
+
+collections:
+  - name: dag_talks
+    label: "DAG Talks"
+    label_singular: "DAG Talk"
+    folder: "seminars/dag/talks"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    path: "{{slug}}/index"
+    extension: qmd
+    format: frontmatter
+    fields:
+      - { label: "Title", name: title, widget: string }
+      - { label: "Speaker", name: speaker, widget: string }
+      - { label: "Date", name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+      - { label: "Seminar", name: seminar, widget: hidden, default: "DAG" }
+      - label: "Content"
+        name: body
+        widget: markdown
+        default: |
+          <nav class="seminar-tabs" aria-label="Seminar navigation">
+            <a class="seminar-tab active" href="../../../dag/">DAG</a>
+            <a class="seminar-tab" href="../../../wall-crossing/">Wall Crossing</a>
+          </nav>
+
+          <header class="talk-header">
+            <p class="eyebrow">DAG · TALK</p>
+            <h1>{{< meta title >}}</h1>
+            <p class="talk-meta">{{< meta speaker >}} <span>·</span> {{< meta date >}}</p>
+          </header>
+
+          ::: {.panel-tabset .talk-panels}
+
+          ## Abstract
+
+          Write the abstract here.
+
+          ## Lecture Notes
+
+          Write the lecture notes here.
+
+          ## Blackboard
+
+          Upload an image with the media button, then insert it here.
+
+          :::
+
+  - name: wall_crossing_talks
+    label: "Wall Crossing Talks"
+    label_singular: "Wall Crossing Talk"
+    folder: "seminars/wall-crossing/talks"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    path: "{{slug}}/index"
+    extension: qmd
+    format: frontmatter
+    fields:
+      - { label: "Title", name: title, widget: string }
+      - { label: "Speaker", name: speaker, widget: string }
+      - { label: "Date", name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+      - { label: "Seminar", name: seminar, widget: hidden, default: "Wall Crossing" }
+      - label: "Content"
+        name: body
+        widget: markdown
+        default: |
+          <nav class="seminar-tabs" aria-label="Seminar navigation">
+            <a class="seminar-tab" href="../../../dag/">DAG</a>
+            <a class="seminar-tab active" href="../../../wall-crossing/">Wall Crossing</a>
+          </nav>
+
+          <header class="talk-header">
+            <p class="eyebrow">WALL CROSSING · TALK</p>
+            <h1>{{< meta title >}}</h1>
+            <p class="talk-meta">{{< meta speaker >}} <span>·</span> {{< meta date >}}</p>
+          </header>
+
+          ::: {.panel-tabset .talk-panels}
+
+          ## Abstract
+
+          Write the abstract here.
+
+          ## Lecture Notes
+
+          Write the lecture notes here.
+
+          ## Blackboard
+
+          Upload an image with the media button, then insert it here.
+
+          :::

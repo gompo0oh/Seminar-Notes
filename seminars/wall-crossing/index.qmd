@@ -1,0 +1,28 @@
+---
+title: "Wall Crossing"
+listing:
+  contents: talks
+  type: table
+  sort: "date desc"
+  fields: [date, title, speaker]
+  field-links: [title]
+  field-display-names:
+    date: "Date"
+    title: "Talk"
+    speaker: "Speaker"
+  date-format: "MMM d, yyyy"
+  table-hover: true
+---
+
+<nav class="seminar-tabs" aria-label="Seminar navigation">
+  <a class="seminar-tab" href="../dag/">DAG</a>
+  <a class="seminar-tab active" aria-current="page" href="../wall-crossing/">Wall Crossing</a>
+</nav>
+
+<header class="seminar-header">
+  <p class="eyebrow">SEMINAR 02</p>
+  <h1>Wall Crossing</h1>
+  <p class="lede">DT theory, stability conditions, CoHA, and moduli spaces.</p>
+</header>
+
+## Talks {.section-title}

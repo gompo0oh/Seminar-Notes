@@ -1,0 +1,35 @@
+---
+title: "Introduction to Derived Stacks"
+speaker: "Kim Algebra"
+date: 2026-08-20
+seminar: "DAG"
+---
+
+<nav class="seminar-tabs" aria-label="Seminar navigation">
+  <a class="seminar-tab active" href="../../../dag/">DAG</a>
+  <a class="seminar-tab" href="../../../wall-crossing/">Wall Crossing</a>
+</nav>
+
+<header class="talk-header">
+  <p class="eyebrow">DAG · TALK</p>
+  <h1>Introduction to Derived Stacks</h1>
+  <p class="talk-meta">Kim Algebra <span>·</span> 20 August 2026</p>
+</header>
+
+::: {.panel-tabset .talk-panels}
+
+## Abstract
+
+An introduction to the motivation and basic language of derived stacks.
+
+## Lecture Notes
+
+### Derived enhancements
+
+Notes will be added here.
+
+## Blackboard
+
+Blackboard images will be added here.
+
+:::

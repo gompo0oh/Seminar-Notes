@@ -1,0 +1,28 @@
+---
+title: "DAG"
+listing:
+  contents: talks
+  type: table
+  sort: "date desc"
+  fields: [date, title, speaker]
+  field-links: [title]
+  field-display-names:
+    date: "Date"
+    title: "Talk"
+    speaker: "Speaker"
+  date-format: "MMM d, yyyy"
+  table-hover: true
+---
+
+<nav class="seminar-tabs" aria-label="Seminar navigation">
+  <a class="seminar-tab active" aria-current="page" href="../dag/">DAG</a>
+  <a class="seminar-tab" href="../wall-crossing/">Wall Crossing</a>
+</nav>
+
+<header class="seminar-header">
+  <p class="eyebrow">SEMINAR 01</p>
+  <h1>Derived Algebraic<br>Geometry</h1>
+  <p class="lede">A reading seminar on derived stacks, deformation theory, and shifted structures.</p>
+</header>
+
+## Talks {.section-title}
