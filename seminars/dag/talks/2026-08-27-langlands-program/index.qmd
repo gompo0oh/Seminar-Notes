@@ -1,0 +1,32 @@
+---
+title: Langlands Program
+speaker: Hyunbok Wi
+date: 2026-08-28
+seminar: DAG
+---
+<nav class="seminar-tabs" aria-label="Seminar navigation">
+  <a class="seminar-tab active" href="../../../dag/">DAG</a>
+  <a class="seminar-tab" href="../../../wall-crossing/">Wall Crossing</a>
+</nav>
+
+<header class="talk-header">
+  <p class="eyebrow">DAG · TALK</p>
+  <h1>{{< meta title >}}</h1>
+  <p class="talk-meta">{{< meta speaker >}} <span>·</span> {{< meta date >}}</p>
+</header>
+
+::: {.panel-tabset .talk-panels}
+
+## Abstract
+
+Write the abstract here.
+
+## Lecture Notes
+
+Write the lecture notes here.
+
+## Blackboard
+
+Upload an image with the media button, then insert it here.
+
+:::
