@@ -6,6 +6,7 @@ project:
 
 website:
   title: "Seminar Notes"
+  site-url: "https://gompo0oh.github.io/Seminar-Notes"
   navbar: false
   page-footer:
     left: "Seminar Notes"
@@ -18,6 +19,8 @@ format:
     toc: false
     smooth-scroll: true
     link-external-newwindow: true
+    filters:
+      - talk-panels.lua
     include-in-header:
       - text: |
           <link rel="preconnect" href="https://fonts.googleapis.com">

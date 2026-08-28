@@ -8,7 +8,7 @@ backend:
   auth_endpoint: auth
 
 media_folder: "assets/uploads"
-public_folder: "/assets/uploads"
+public_folder: "/Seminar-Notes/assets/uploads"
 publish_mode: simple
 editor:
   preview: false
@@ -28,36 +28,15 @@ collections:
       - { label: "Speaker", name: speaker, widget: string }
       - { label: "Date", name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false }
       - { label: "Seminar", name: seminar, widget: hidden, default: "DAG" }
-      - label: "Content"
-        name: body
-        widget: markdown
-        default: |
-          <nav class="seminar-tabs" aria-label="Seminar navigation">
-            <a class="seminar-tab active" href="../../../dag/">DAG</a>
-            <a class="seminar-tab" href="../../../wall-crossing/">Wall Crossing</a>
-          </nav>
-
-          <header class="talk-header">
-            <p class="eyebrow">DAG · TALK</p>
-            <h1>{{< meta title >}}</h1>
-            <p class="talk-meta">{{< meta speaker >}} <span>·</span> {{< meta date >}}</p>
-          </header>
-
-          ::: {.panel-tabset .talk-panels}
-
-          ## Abstract
-
-          Write the abstract here.
-
-          ## Lecture Notes
-
-          Write the lecture notes here.
-
-          ## Blackboard
-
-          Upload an image with the media button, then insert it here.
-
-          :::
+      - { label: "Abstract", name: abstract, widget: text, required: false }
+      - { label: "Lecture notes (.tex)", name: lecture_note, widget: file, required: false, hint: "Upload one .tex file." }
+      - label: "Blackboard photographs"
+        name: blackboard
+        widget: list
+        required: false
+        fields:
+          - { label: "Image", name: image, widget: image }
+      - { name: cms_structured, widget: hidden, default: true }
 
   - name: wall_crossing_talks
     label: "Wall Crossing Talks"
@@ -73,33 +52,12 @@ collections:
       - { label: "Speaker", name: speaker, widget: string }
       - { label: "Date", name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false }
       - { label: "Seminar", name: seminar, widget: hidden, default: "Wall Crossing" }
-      - label: "Content"
-        name: body
-        widget: markdown
-        default: |
-          <nav class="seminar-tabs" aria-label="Seminar navigation">
-            <a class="seminar-tab" href="../../../dag/">DAG</a>
-            <a class="seminar-tab active" href="../../../wall-crossing/">Wall Crossing</a>
-          </nav>
-
-          <header class="talk-header">
-            <p class="eyebrow">WALL CROSSING · TALK</p>
-            <h1>{{< meta title >}}</h1>
-            <p class="talk-meta">{{< meta speaker >}} <span>·</span> {{< meta date >}}</p>
-          </header>
-
-          ::: {.panel-tabset .talk-panels}
-
-          ## Abstract
-
-          Write the abstract here.
-
-          ## Lecture Notes
-
-          Write the lecture notes here.
-
-          ## Blackboard
-
-          Upload an image with the media button, then insert it here.
-
-          :::
+      - { label: "Abstract", name: abstract, widget: text, required: false }
+      - { label: "Lecture notes (.tex)", name: lecture_note, widget: file, required: false, hint: "Upload one .tex file." }
+      - label: "Blackboard photographs"
+        name: blackboard
+        widget: list
+        required: false
+        fields:
+          - { label: "Image", name: image, widget: image }
+      - { name: cms_structured, widget: hidden, default: true }
