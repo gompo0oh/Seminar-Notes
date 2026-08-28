@@ -4,6 +4,8 @@ backend:
   name: github
   repo: gompo0oh/Seminar-Notes
   branch: main
+  base_url: https://seminar-notes-auth.alex030628.workers.dev
+  auth_endpoint: auth
 
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
