@@ -10,7 +10,7 @@ listing:
     date: "Date"
     title: "Talk"
     speaker: "Speaker"
-  date-format: "MMM d, yyyy"
+  date-format: "medium"
   table-hover: true
 ---
 
@@ -21,7 +21,7 @@ listing:
 
 <header class="seminar-header">
   <p class="eyebrow">SEMINAR 01</p>
-  <h1>Derived Algebraic<br>Geometry</h1>
+  <h1>Derived Algebraic Geometry</h1>
   <p class="lede">A reading seminar on derived stacks, deformation theory, and shifted structures.</p>
 </header>
 

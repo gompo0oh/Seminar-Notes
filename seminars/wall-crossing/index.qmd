@@ -10,7 +10,7 @@ listing:
     date: "Date"
     title: "Talk"
     speaker: "Speaker"
-  date-format: "MMM d, yyyy"
+  date-format: "medium"
   table-hover: true
 ---
 
